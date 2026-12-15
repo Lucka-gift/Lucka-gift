@@ -1,6 +1,11 @@
 <p align="center">
   <img src="./banner.svg" alt="Lucka-gift - Développeur créatif" width="100%"/>
 </p>
+<p align="center">
+  <img src="./lucka-math-tech-animation.gif"
+       width="100%"
+       alt="Math and Tech animated background"/>
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/D%C3%A9veloppeur_Web-2a1b10?style=for-the-badge&logo=code&logoColor=f28c28"/>
