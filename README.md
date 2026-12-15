@@ -47,5 +47,10 @@
   <img src="https://img.shields.io/badge/Laravel-2a1b10?style=flat-square&logo=laravel&logoColor=f28c28&color=f28c28&labelColor=2a1b10"/>
   <img src="https://img.shields.io/badge/PHP-2a1b10?style=flat-square&logo=php&logoColor=f28c28&color=f28c28&labelColor=2a1b10"/>
 </p>
+<p align="center">
+  <img src="./lucka-math-tech-animation.gif"
+       width="100%"
+       alt="Math and Tech animated background"/>
+</p>
 
 <!-- Ajoutez ici vos autres technologies en copiant une ligne <img> ci-dessus -->
