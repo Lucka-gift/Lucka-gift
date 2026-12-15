@@ -2,13 +2,7 @@
   <img src="./banner.svg" alt="Lucka-gift - Développeur créatif" width="100%"/>
 </p>
 <p align="center">
-  <img src="./lucka-tech-orbit-animation.gif"
-       width="100%"
-       alt="Math and Tech animated background"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/D%C3%A9veloppeur_Web-2a1b10?style=for-the-badge&logo=code&logoColor=f28c28"/>
+<img src="https://img.shields.io/badge/D%C3%A9veloppeur_Web-2a1b10?style=for-the-badge&logo=code&logoColor=f28c28"/>
 <img src="https://img.shields.io/badge/Passionn%C3%A9_de_Tech-2a1b10?style=for-the-badge&logo=cpu&logoColor=f28c28"/>
 <img src="https://img.shields.io/badge/CyberS%C3%A9curit%C3%A9-2a1b10?style=for-the-badge&logo=shield-check&logoColor=f28c28"/>
 <img src="https://img.shields.io/badge/Open_Source-2a1b10?style=for-the-badge&logo=github&logoColor=f28c28"/>
@@ -18,7 +12,11 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Lucka-gift&show_icons=true&hide_border=true&bg_color=2a1b10&title_color=f28c28&icon_color=f28c28&text_color=e9dccd&ring_color=f28c28&include_all_commits=true&count_private=true"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lucka-gift&layout=compact&hide_border=true&bg_color=2a1b10&title_color=f28c28&text_color=e9dccd"/>
 </p>
-
+<p align="center">
+  <img src="./lucka-tech-orbit-animation.gif"
+       width="100%"
+       alt="Math and Tech animated background"/>
+</p>
 <h2>
   <img src="https://api.iconify.design/lucide/folder-open.svg?color=%23f28c28"
        width="22"
