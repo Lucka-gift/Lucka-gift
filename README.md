@@ -2,7 +2,7 @@
   <img src="./banner.svg" alt="Lucka-gift - Développeur créatif" width="100%"/>
 </p>
 <p align="center">
-  <img src="./lucka-math-tech-animation.gif"
+  <img src="./lucka-tech-orbit-animation.gif"
        width="100%"
        alt="Math and Tech animated background"/>
 </p>
